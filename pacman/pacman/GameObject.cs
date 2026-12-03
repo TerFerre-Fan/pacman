@@ -7,7 +7,7 @@ using System.Runtime.Intrinsics.X86;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace AstroidGame
+namespace pacman
 {
     public abstract class GameObject
     {
@@ -34,7 +34,7 @@ namespace AstroidGame
         {
             if (!IsActive) return;
             TopLeftPosition += Movement; // no rotation, just straight lines
-            
+            MoveGameObject();
             if(IsOutOfScreen)
                 IsActive = false;
             Visualization.Update(gametime);
@@ -90,6 +90,11 @@ namespace AstroidGame
             if(!other.IsActive) return false;
             return HitBox.Intersects(other.HitBox);
             
+        }
+
+        protected virtual void MoveGameObject()
+        { 
+        
         }
     }
 }

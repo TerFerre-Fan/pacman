@@ -1,17 +1,17 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\DAE\\Labo-prog\\week7\\pacman\\",
+  "WorkspaceRootPath": "C:\\Users\\vinnz\\OneDrive\\Documenten\\GitHub\\pacman\\pacman\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{14B031AD-8BED-A633-7FD8-77E4F504F802}|pacman\\pacman.csproj|c:\\dae\\labo-prog\\week7\\pacman\\pacman\\gameobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{14B031AD-8BED-A633-7FD8-77E4F504F802}|pacman\\pacman.csproj|c:\\users\\vinnz\\onedrive\\documenten\\github\\pacman\\pacman\\pacman\\gameobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{14B031AD-8BED-A633-7FD8-77E4F504F802}|pacman\\pacman.csproj|solutionrelative:pacman\\gameobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{14B031AD-8BED-A633-7FD8-77E4F504F802}|pacman\\pacman.csproj|c:\\dae\\labo-prog\\week7\\pacman\\pacman\\spritesheet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{14B031AD-8BED-A633-7FD8-77E4F504F802}|pacman\\pacman.csproj|c:\\users\\vinnz\\onedrive\\documenten\\github\\pacman\\pacman\\pacman\\spritesheet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{14B031AD-8BED-A633-7FD8-77E4F504F802}|pacman\\pacman.csproj|solutionrelative:pacman\\spritesheet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{14B031AD-8BED-A633-7FD8-77E4F504F802}|pacman\\pacman.csproj|c:\\dae\\labo-prog\\week7\\pacman\\pacman\\game1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{14B031AD-8BED-A633-7FD8-77E4F504F802}|pacman\\pacman.csproj|c:\\users\\vinnz\\onedrive\\documenten\\github\\pacman\\pacman\\pacman\\game1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{14B031AD-8BED-A633-7FD8-77E4F504F802}|pacman\\pacman.csproj|solutionrelative:pacman\\game1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -28,11 +28,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "GameObject.cs",
-              "DocumentMoniker": "C:\\DAE\\Labo-prog\\week7\\pacman\\pacman\\GameObject.cs",
+              "DocumentMoniker": "C:\\Users\\vinnz\\OneDrive\\Documenten\\GitHub\\pacman\\pacman\\pacman\\GameObject.cs",
               "RelativeDocumentMoniker": "pacman\\GameObject.cs",
-              "ToolTip": "C:\\DAE\\Labo-prog\\week7\\pacman\\pacman\\GameObject.cs",
+              "ToolTip": "C:\\Users\\vinnz\\OneDrive\\Documenten\\GitHub\\pacman\\pacman\\pacman\\GameObject.cs",
               "RelativeToolTip": "pacman\\GameObject.cs",
-              "ViewState": "AgIAADUAAAAAAAAAAAAUwBoAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAADUAAAAAAAAAAAAUwFIAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-03T13:04:15.156Z",
               "EditorCaption": ""
@@ -41,9 +41,9 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "SpriteSheet.cs",
-              "DocumentMoniker": "C:\\DAE\\Labo-prog\\week7\\pacman\\pacman\\SpriteSheet.cs",
+              "DocumentMoniker": "C:\\Users\\vinnz\\OneDrive\\Documenten\\GitHub\\pacman\\pacman\\pacman\\SpriteSheet.cs",
               "RelativeDocumentMoniker": "pacman\\SpriteSheet.cs",
-              "ToolTip": "C:\\DAE\\Labo-prog\\week7\\pacman\\pacman\\SpriteSheet.cs",
+              "ToolTip": "C:\\Users\\vinnz\\OneDrive\\Documenten\\GitHub\\pacman\\pacman\\pacman\\SpriteSheet.cs",
               "RelativeToolTip": "pacman\\SpriteSheet.cs",
               "ViewState": "AgIAAA8AAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -53,9 +53,9 @@
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "Game1.cs",
-              "DocumentMoniker": "C:\\DAE\\Labo-prog\\week7\\pacman\\pacman\\Game1.cs",
+              "DocumentMoniker": "C:\\Users\\vinnz\\OneDrive\\Documenten\\GitHub\\pacman\\pacman\\pacman\\Game1.cs",
               "RelativeDocumentMoniker": "pacman\\Game1.cs",
-              "ToolTip": "C:\\DAE\\Labo-prog\\week7\\pacman\\pacman\\Game1.cs",
+              "ToolTip": "C:\\Users\\vinnz\\OneDrive\\Documenten\\GitHub\\pacman\\pacman\\pacman\\Game1.cs",
               "RelativeToolTip": "pacman\\Game1.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
