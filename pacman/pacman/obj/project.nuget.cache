@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "PSfH0Hc+ics=",
+  "dgSpecHash": "T/sMXR4+tio=",
   "success": true,
-  "projectFilePath": "C:\\DAE\\Labo-prog\\week7\\pacman\\pacman\\pacman.csproj",
+  "projectFilePath": "C:\\Users\\vinnz\\OneDrive\\Documenten\\GitHub\\pacman\\pacman\\pacman\\pacman.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\vinnz\\.nuget\\packages\\microsoft.netcore.platforms\\1.1.0\\microsoft.netcore.platforms.1.1.0.nupkg.sha512",
     "C:\\Users\\vinnz\\.nuget\\packages\\microsoft.netcore.targets\\1.1.0\\microsoft.netcore.targets.1.1.0.nupkg.sha512",

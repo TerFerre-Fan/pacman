@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\DAE\\Labo-prog\\week7\\pacman\\pacman\\pacman.csproj": {}
+    "C:\\Users\\vinnz\\OneDrive\\Documenten\\GitHub\\pacman\\pacman\\pacman\\pacman.csproj": {}
   },
   "projects": {
-    "C:\\DAE\\Labo-prog\\week7\\pacman\\pacman\\pacman.csproj": {
+    "C:\\Users\\vinnz\\OneDrive\\Documenten\\GitHub\\pacman\\pacman\\pacman\\pacman.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\DAE\\Labo-prog\\week7\\pacman\\pacman\\pacman.csproj",
+        "projectUniqueName": "C:\\Users\\vinnz\\OneDrive\\Documenten\\GitHub\\pacman\\pacman\\pacman\\pacman.csproj",
         "projectName": "pacman",
-        "projectPath": "C:\\DAE\\Labo-prog\\week7\\pacman\\pacman\\pacman.csproj",
+        "projectPath": "C:\\Users\\vinnz\\OneDrive\\Documenten\\GitHub\\pacman\\pacman\\pacman\\pacman.csproj",
         "packagesPath": "C:\\Users\\vinnz\\.nuget\\packages\\",
-        "outputPath": "C:\\DAE\\Labo-prog\\week7\\pacman\\pacman\\obj\\",
+        "outputPath": "C:\\Users\\vinnz\\OneDrive\\Documenten\\GitHub\\pacman\\pacman\\pacman\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

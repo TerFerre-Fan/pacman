@@ -32,7 +32,7 @@
               "RelativeDocumentMoniker": "pacman\\GameObject.cs",
               "ToolTip": "C:\\DAE\\Labo-prog\\week7\\pacman\\pacman\\GameObject.cs",
               "RelativeToolTip": "pacman\\GameObject.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAADUAAAAAAAAAAAAUwBoAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-03T13:04:15.156Z",
               "EditorCaption": ""
@@ -47,8 +47,7 @@
               "RelativeToolTip": "pacman\\SpriteSheet.cs",
               "ViewState": "AgIAAA8AAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T13:01:05.088Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-03T13:01:05.088Z"
             },
             {
               "$type": "Document",
